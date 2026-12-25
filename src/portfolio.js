@@ -90,10 +90,24 @@ const skills = {
       title: "Data Science & AI",
       fileName: "DataScienceImg",
       skills: [
-        "⚡ Machine learning and deep learning, from fraud detection to recommendation systems and computer vision.",
-        "⚡ LLM applications: retrieval, agents and grounded question answering.",
-        "⚡ End-to-end pipelines, from data extraction to deployment on AWS.",
-        "⚡ Dashboards and explainable models that help teams make decisions.",
+        {
+          title: "Machine learning",
+          text:
+            "From fraud detection to recommendation systems and computer vision.",
+        },
+        {
+          title: "LLM applications",
+          text: "Retrieval, agents and grounded question answering.",
+        },
+        {
+          title: "End-to-end pipelines",
+          text: "From data extraction to deployment on AWS.",
+        },
+        {
+          title: "Decision support",
+          text:
+            "Dashboards and explainable models that help teams make decisions.",
+        },
       ],
       // Each icon has to exist in src/assets/icons.json.
       softwareSkills: [
@@ -233,8 +247,8 @@ const degrees = {
       alt_name: "University at Buffalo",
       duration: "2024 - 2025",
       descriptions: [
-        "⚡ Graduated with a 4.0/4.0 GPA, focusing on deep learning, computer vision and NLP.",
-        "⚡ Graduate Teaching Assistant for Data Management and Query Language.",
+        "Graduated with a 4.0/4.0 GPA, focusing on deep learning, computer vision and NLP.",
+        "Graduate Teaching Assistant for Data Management and Query Language.",
       ],
       website_link: "https://www.buffalo.edu/",
     },
@@ -245,8 +259,8 @@ const degrees = {
       alt_name: "IIT Madras",
       duration: "2016 - 2021",
       descriptions: [
-        "⚡ Thesis: 3D vision-based navigation using deep reinforcement learning, advised by Dr. V. Srinivasa Chakravarthy.",
-        "⚡ Graduate Teaching Assistant for Applied Programming Lab (Python).",
+        "Thesis: 3D vision-based navigation using deep reinforcement learning, advised by Dr. V. Srinivasa Chakravarthy.",
+        "Graduate Teaching Assistant for Applied Programming Lab (Python).",
       ],
       website_link: "https://www.iitm.ac.in/",
     },

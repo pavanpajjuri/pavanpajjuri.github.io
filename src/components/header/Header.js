@@ -1,6 +1,5 @@
 import React, { Component } from "react";
 import "./Header.css";
-import { Fade } from "react-reveal";
 import { NavLink, Link } from "react-router-dom";
 import { greeting, settings } from "../../portfolio.js";
 import SeoHeader from "../seoHeader/SeoHeader";
@@ -18,11 +17,11 @@ const onMouseOut = (event) => {
 class Header extends Component {
   render() {
     const theme = this.props.theme;
-    const link = settings.isSplash ? "/splash" : "home";
+    const link = settings.isSplash ? "/splash" : "/home";
     return (
-      <Fade top duration={1000} distance="20px">
+      <>
         <SeoHeader />
-        <div>
+        <div className="header-bar" style={{ backgroundColor: theme.body }}>
           <header className="header">
             <NavLink to={link} tag={Link} className="logo">
               <span style={{ color: theme.text }}> &lt;</span>
@@ -111,7 +110,7 @@ class Header extends Component {
             </ul>
           </header>
         </div>
-      </Fade>
+      </>
     );
   }
 }

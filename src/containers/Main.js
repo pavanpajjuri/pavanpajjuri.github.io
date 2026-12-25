@@ -1,5 +1,5 @@
-import React, { Component } from "react";
-import { Route, Switch, BrowserRouter } from "react-router-dom";
+import React, { Component, useLayoutEffect } from "react";
+import { Route, Switch, BrowserRouter, withRouter } from "react-router-dom";
 import Home from "../pages/home/HomeComponent";
 import Splash from "../pages/splash/Splash";
 import Education from "../pages/education/EducationComponent";
@@ -10,10 +10,21 @@ import Projects from "../pages/projects/Projects";
 import { settings } from "../portfolio.js";
 import Error404 from "../pages/errors/error404/Error";
 
+// Open every tab from its top. Back and forward keep the browser's position.
+const ScrollToTop = withRouter(({ location, history }) => {
+  useLayoutEffect(() => {
+    if (history.action !== "POP") {
+      window.scrollTo({ top: 0, behavior: "instant" });
+    }
+  }, [location, history]);
+  return null;
+});
+
 export default class Main extends Component {
   render() {
     return (
       <BrowserRouter basename="/">
+        <ScrollToTop />
         <Switch>
           <Route
             path="/"
