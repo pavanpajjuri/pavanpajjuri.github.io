@@ -10,6 +10,7 @@
 
 .contact-heading-div {
   display: flex;
+  margin-top: 30px;
 }
 
 .blog-heading-div {
@@ -39,6 +40,11 @@
   justify-content: center;
   max-width: 100%;
   height: auto; /* Ensures it doesn’t stretch */
+}
+
+.contact-heading-img-div img {
+  width: 500px;
+  max-width: 100%;
 }
 
 .blog-heading-img-div {

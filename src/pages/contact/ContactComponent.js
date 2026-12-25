@@ -25,7 +25,7 @@ class Contact extends Component {
               <div className="contact-heading-img-div">
                 <img
                   src={require(`../../assets/images/${ContactData["profile_image_path"]}`)}
-                  alt=""
+                  alt="Pavan Pajjuri"
                 />
               </div>
               <div className="contact-heading-text-div">

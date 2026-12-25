@@ -506,7 +506,7 @@ const publications = {
 const contactPageData = {
   contactSection: {
     title: "Contact Me",
-    profile_image_path: "pavan.png",
+    profile_image_path: "pavan.webp",
     description:
       "I’d love to hear from you. Email is the best way to reach me.",
   },
