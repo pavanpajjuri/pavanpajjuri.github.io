@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@import "@fontsource-variable/hanken-grotesk";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: light;
+  --page: #fbfcfd;
+  --panel: #f0f3f7;
+  --ink: #141a24;
+  --muted: #535f70;
+  --rule: #dce2ea;
+  --accent: #1f45b5;
+  --on-accent: #ffffff;
+}
+[data-theme="dark"] {
+  color-scheme: dark;
+  --page: #0f141c;
+  --panel: #18202b;
+  --ink: #e9edf3;
+  --muted: #a0acbd;
+  --rule: #2a3442;
+  --accent: #9ab5ff;
+  --on-accent: #0f141c;
+}
+
+@theme inline {
+  --font-sans: "Hanken Grotesk Variable", system-ui, sans-serif;
+  --color-page: var(--page);
+  --color-panel: var(--panel);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-on-accent: var(--on-accent);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; }
+  body { @apply bg-page text-ink font-sans text-[1.0625rem] leading-relaxed antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
+  p, li { text-wrap: pretty; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+  ::selection { background: var(--accent); color: var(--on-accent); }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    * { transition: none !important; }
+  }
+}
+
+@utility link {
+  color: var(--accent);
+  font-weight: 550;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 35%, transparent);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  transition: text-decoration-color 150ms;
+  &:hover { text-decoration-color: currentColor; }
+}

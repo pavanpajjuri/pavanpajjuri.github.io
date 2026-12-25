@@ -1,0 +1,143 @@
+---
+import { Image } from "astro:assets";
+import Base from "../layouts/Base.astro";
+import Header from "../components/Header.astro";
+import Section from "../components/Section.astro";
+import Figure from "../components/Figure.astro";
+import portrait from "../assets/portrait.png";
+import { profile } from "../data/profile";
+import { jobs } from "../data/experience";
+import { featured, more } from "../data/projects";
+import { skills, education, certifications, writing } from "../data/background";
+
+const month = (d: string) =>
+  new Date(d).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" });
+---
+
+<Base title={`${profile.name} | ${profile.role}`}>
+  <div id="top"></div>
+  <Header />
+  <main id="main" class="mx-auto max-w-5xl px-5 sm:px-8">
+    <section aria-label="Introduction" class="grid items-center gap-8 py-12 sm:py-20 md:grid-cols-[1fr_auto] md:gap-14">
+      <Image src={portrait} alt="Portrait of Pavan Pajjuri" widths={[128, 256, 288, 576]} sizes="(min-width: 768px) 288px, 128px" loading="eager" fetchpriority="high" class="size-32 rounded-full md:order-last md:size-72" />
+      <div>
+        <p class="text-lg text-muted">{profile.role}</p>
+        <h1 class="mt-2 max-w-[17ch] text-[2.375rem] font-semibold leading-[1.08] tracking-[-0.025em] sm:text-[3.25rem]">{profile.headline}</h1>
+        <p class="mt-5 max-w-[58ch] text-lg text-muted">{profile.intro}</p>
+        <div class="mt-8 flex flex-wrap items-center gap-x-4 gap-y-4 sm:gap-x-6">
+          <a href={profile.resume} class="rounded bg-accent px-4 py-2.5 sm:px-5 font-semibold text-on-accent transition-opacity hover:opacity-90">View resume</a>
+          <a href={profile.github} class="link">GitHub</a>
+          <a href={profile.linkedin} class="link">LinkedIn</a>
+          <a href={`mailto:${profile.email}`} class="link">Email</a>
+        </div>
+      </div>
+    </section>
+
+    <Section id="experience" title="Experience">
+      <div class="space-y-12">
+        {jobs.map((job) => (
+          <article class="grid gap-x-10 gap-y-4 md:grid-cols-[15rem_1fr]">
+            <div class="text-muted">
+              <p>{job.dates}</p>
+              <p>{job.location}</p>
+            </div>
+            <div>
+              <h3 class="text-xl font-semibold leading-snug">{job.title}, <a href={job.url} class="link">{job.company}</a></h3>
+              <ul class="mt-4 max-w-[65ch] list-disc space-y-2.5 pl-5 marker:text-muted">
+                {job.points.map((p) => <li>{p}</li>)}
+              </ul>
+            </div>
+          </article>
+        ))}
+      </div>
+    </Section>
+
+    <Section id="projects" title="Projects">
+      <div class="space-y-16 sm:space-y-20">
+        {featured.map((p) => (
+          <article class="grid items-start gap-7 md:grid-cols-[5fr_6fr] md:gap-12">
+            <Figure kind={p.figure} />
+            <div>
+              <h3 class="text-2xl font-semibold leading-snug tracking-tight">{p.title}</h3>
+              <p class="mt-3 text-lg">{p.summary}</p>
+              <ul class="mt-4 list-disc space-y-2 pl-5 text-muted marker:text-muted">
+                {p.details.map((d) => <li>{d}</li>)}
+              </ul>
+              <p class="mt-5 text-[0.9375rem]"><span class="text-muted">Built with</span> {p.tech.join(", ")}</p>
+              <p class="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+                {p.links.map((l) => <a href={l.url} class="link" aria-label={`${l.label}: ${p.title}`}>{l.label}</a>)}
+              </p>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <h3 class="mb-2 mt-16 text-xl font-semibold sm:mt-20">More projects</h3>
+      <ul class="divide-y divide-rule">
+        {more.map((p) => (
+          <li class="grid gap-x-10 gap-y-1 py-4 md:grid-cols-[15rem_1fr]">
+            <a href={p.url} class="link justify-self-start">{p.title}</a>
+            <span class="text-muted">{p.summary}</span>
+          </li>
+        ))}
+      </ul>
+    </Section>
+
+    <Section id="skills" title="Skills">
+      <dl class="space-y-4">
+        {skills.map((s) => (
+          <div class="grid gap-x-10 md:grid-cols-[15rem_1fr]">
+            <dt class="text-muted">{s.group}</dt>
+            <dd class="font-medium">{s.items.join(", ")}</dd>
+          </div>
+        ))}
+      </dl>
+    </Section>
+
+    <Section id="education" title="Education">
+      <div class="space-y-10">
+        {education.map((e) => (
+          <article class="grid gap-x-10 gap-y-3 md:grid-cols-[15rem_1fr]">
+            <p class="text-muted">{e.dates}</p>
+            <div>
+              <h3 class="text-xl font-semibold leading-snug">{e.degree}</h3>
+              <p class="mt-1"><a href={e.url} class="link">{e.school}</a></p>
+              <ul class="mt-3 max-w-[65ch] list-disc space-y-1.5 pl-5 text-muted marker:text-muted">
+                {e.points.map((p) => <li>{p}</li>)}
+              </ul>
+            </div>
+          </article>
+        ))}
+        <div class="grid gap-x-10 gap-y-1 md:grid-cols-[15rem_1fr]">
+          <h3 class="text-muted">Certifications</h3>
+          <p>{certifications}</p>
+        </div>
+      </div>
+    </Section>
+
+    <Section id="writing" title="Writing">
+      <ul class="space-y-4">
+        {writing.map((w) => (
+          <li class="grid gap-x-10 gap-y-1 md:grid-cols-[15rem_1fr]">
+            <span class="text-muted"><time datetime={w.date}>{month(w.date)}</time>, {w.outlet}</span>
+            <a href={w.url} class="link justify-self-start">{w.title}</a>
+          </li>
+        ))}
+      </ul>
+    </Section>
+
+    <Section id="contact" title="Contact">
+      <p class="max-w-[58ch] text-lg text-muted">The best way to reach me is by email.</p>
+      <p class="mt-3"><a href={`mailto:${profile.email}`} class="link text-xl sm:text-3xl">{profile.email}</a></p>
+      <p class="mt-7 flex flex-wrap gap-x-6 gap-y-2">
+        <a href={profile.linkedin} class="link">LinkedIn</a>
+        <a href={profile.github} class="link">GitHub</a>
+        <a href={profile.x} class="link">X</a>
+        <a href={profile.resume} class="link">Resume</a>
+      </p>
+    </Section>
+  </main>
+  <footer class="border-t border-rule">
+    <p class="mx-auto max-w-5xl px-5 py-8 text-sm text-muted sm:px-8">© {new Date().getFullYear()} {profile.name}</p>
+  </footer>
+</Base>

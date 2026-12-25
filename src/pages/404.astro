@@ -1,0 +1,12 @@
+---
+import Base from "../layouts/Base.astro";
+import { profile } from "../data/profile";
+---
+
+<Base title={`Page not found | ${profile.name}`} noindex>
+  <main class="mx-auto flex min-h-dvh max-w-5xl flex-col justify-center px-5 sm:px-8">
+    <h1 class="text-4xl font-semibold tracking-tight">Page not found</h1>
+    <p class="mt-4 text-lg text-muted">This address doesn’t exist, or the page has moved.</p>
+    <p class="mt-6"><a href="/" class="link">Go to the home page</a></p>
+  </main>
+</Base>
