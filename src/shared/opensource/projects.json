@@ -2,130 +2,79 @@
   "data": [
     {
       "id": "1",
-      "name": "Fine Tuning LLMs for Conversational-AI",
-      "createdAt": "",
-      "url": "https://github.com/pavanpajjuri/Fine-Tuning-Large-Language-Models-for-Conversational-AI",
-      "description": "Optimized and fine-tuned FLAN-T5 LLM for enhanced dialogue summarization, improving coherence and contextual relevance",
+      "name": "Optimizers from scratch",
+      "url": "https://github.com/pavanpajjuri/Optimizers-from-Scratch",
+      "description": "SGD, momentum, Adagrad, RMSProp and Adam, implemented and explained with plots.",
       "isFork": false,
       "languages": [
         {
           "name": "Python",
-          "iconifyClass": "logos-python"
+          "iconifyClass": "logos:python"
         },
         {
           "name": "Jupyter Notebook",
-          "iconifyClass": "logos-jupyter"
-        },
-        {
-          "name": "PyTorch",
-          "iconifyClass": "logos-pytorch"
-        },
-        {
-          "name": "AWS",
-          "iconifyClass": "logos-aws"
+          "iconifyClass": "logos:jupyter"
         }
       ]
     },
     {
       "id": "2",
-      "name": "GAN from Scratch",
+      "name": "GAN from scratch",
       "url": "https://github.com/pavanpajjuri/GAN-from-scratch",
-      "description": "Implemented a Generative Adversarial Network (GAN) from scratch in PyTorch for image generation.",
+      "description": "An image generator trained on CIFAR‑10 in PyTorch.",
       "isFork": false,
       "languages": [
         {
           "name": "Python",
-          "iconifyClass": "logos-python"
+          "iconifyClass": "logos:python"
         },
         {
           "name": "PyTorch",
-          "iconifyClass": "logos-pytorch"
-        },
-        {
-          "name": "Jupyter Notebook",
-          "iconifyClass": "logos-jupyter"
+          "iconifyClass": "logos:pytorch-icon"
         }
       ]
     },
     {
       "id": "3",
-      "name": "Text-to-Image GAN from Scratch",
-      "url": "https://github.com/pavanpajjuri/Text-to-Image-GAN-from-scratch",
-      "description": "Developed a Text-to-Image GAN from scratch, generating images from textual descriptions with improved fidelity.",
+      "name": "LLM fine-tuning labs",
+      "url": "https://github.com/pavanpajjuri/Fine-Tuning-Large-Language-Models-for-Conversational-AI",
+      "description": "DeepLearning.AI coursework: FLAN-T5 summarization with LoRA, and detoxification with PPO.",
       "isFork": false,
       "languages": [
         {
           "name": "Python",
-          "iconifyClass": "logos-python"
+          "iconifyClass": "logos:python"
         },
         {
           "name": "PyTorch",
-          "iconifyClass": "logos-pytorch"
+          "iconifyClass": "logos:pytorch-icon"
         },
         {
-          "name": "Jupyter Notebook",
-          "iconifyClass": "logos-jupyter"
+          "name": "Hugging Face",
+          "iconifyClass": "logos:hugging-face-icon"
         }
       ]
     },
     {
       "id": "4",
-      "name": "end-to-end AWS Sagemaker deployment for text-to-image GAN",
-      "url": "https://github.com/pavanpajjuri/End-to-End-AWS-SageMaker-Deployment-for-Text-to-Image-GAN",
-      "description": "Built an end-to-end pipeline for training and deploying a Text-to-Image GAN model on AWS SageMaker, enabling scalable and efficient deep learning inference.",
+      "name": "ML algorithms from scratch",
+      "url": "https://github.com/pavanpajjuri/ml-algos-from-scratch",
+      "description": "Decision trees, random forests, SVM, AdaBoost, k-means, PCA and more, each written from scratch.",
       "isFork": false,
       "languages": [
         {
           "name": "Python",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "AWS",
-          "iconifyClass": "logos-aws"
-        },
-        {
-          "name": "Docker",
-          "iconifyClass": "logos-docker"
+          "iconifyClass": "logos:python"
         }
       ]
     },
     {
       "id": "5",
-      "name": "Transformers from Scratch",
-      "url": "https://github.com/pavanpajjuri/Transformers-from-scratch",
-      "description": "Implemented a Transformer architecture from scratch, including self-attention, positional encoding, and training pipeline.",
+      "name": "Airline satisfaction database",
+      "url": "https://github.com/pavanpajjuri/airline-passenger-satisfaction",
+      "description": "A relational database for passenger feedback, flight details and ratings.",
       "isFork": false,
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "PyTorch",
-          "iconifyClass": "logos-pytorch"
-        },
-        {
-          "name": "Jupyter Notebook",
-          "iconifyClass": "logos-jupyter"
-        }
-      ]
-    },
-    {
-      "id": "6",
-      "name": "Optimizers from Scratch",
-      "url": "https://github.com/pavanpajjuri/Optimizers-from-Scratch",
-      "description": "Implemented various optimization algorithms from scratch, including Adam, RMSprop, and SGD for deep learning.",
-      "isFork": false,
-      "languages": [
-        {
-          "name": "Python",
-          "iconifyClass": "logos-python"
-        },
-        {
-          "name": "Jupyter Notebook",
-          "iconifyClass": "logos-jupyter"
-        }
-      ]
+      "languages": []
     }
   ]
 }

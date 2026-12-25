@@ -46,19 +46,21 @@ class SkillSection extends Component {
                   <SoftwareSkill logos={skill.softwareSkills} />
                 </Fade>
                 <Fade right duration={2000}>
-                  <div>
-                    {skill.skills.map((skillSentence, i) => {
-                      return (
-                        <p
-                          key={i}
-                          className="subTitle skills-text"
-                          style={{ color: theme.secondaryText }}
-                        >
-                          {skillSentence}
-                        </p>
-                      );
-                    })}
-                  </div>
+                  <ul className="skills-list">
+                    {skill.skills.map(({ title, lines }) => (
+                      <li
+                        key={title}
+                        style={{ borderColor: theme.imageHighlight }}
+                      >
+                        <h2 style={{ color: theme.text }}>{title}</h2>
+                        {lines.map((line) => (
+                          <p key={line} style={{ color: theme.secondaryText }}>
+                            {line}
+                          </p>
+                        ))}
+                      </li>
+                    ))}
+                  </ul>
                 </Fade>
               </div>
             </div>

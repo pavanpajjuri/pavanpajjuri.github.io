@@ -22,12 +22,16 @@ export default function Greeting(props) {
                   ( {greeting.nickname} )
                 </h2>
               )}
-              <p
-                className="greeting-text-p subTitle"
+              <ul
+                className="greeting-highlights"
                 style={{ color: theme.secondaryText }}
               >
-                {greeting.subTitle}
-              </p>
+                {greeting.highlights.map(([lead, rest]) => (
+                  <li key={lead}>
+                    <strong style={{ color: theme.text }}>{lead}</strong> {rest}
+                  </li>
+                ))}
+              </ul>
               <SocialMedia theme={theme} />
               <div className="portfolio-repo-btn-div">
                 <Button

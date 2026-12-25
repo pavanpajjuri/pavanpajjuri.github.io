@@ -1,6 +1,7 @@
 import React from "react";
 import "./SocialMedia.css";
 import { socialMediaLinks } from "../../portfolio";
+import Icon from "../icon/Icon";
 import styled from "styled-components";
 
 const IconWrapper = styled.span`
@@ -21,12 +22,19 @@ export default function socialMedia(props) {
           <a
             key={i}
             href={media.link}
+            aria-label={media.name}
             className={`icon-button`}
             target="_blank"
             rel="noopener noreferrer"
           >
             <IconWrapper {...media} {...props}>
-              <i className={`fab ${media.fontAwesomeIcon}`}></i>
+              {media.iconName ? (
+                <i>
+                  <Icon name={media.iconName} />
+                </i>
+              ) : (
+                <i className={`fab ${media.fontAwesomeIcon}`}></i>
+              )}
             </IconWrapper>
             {/* <span></span> */}
           </a>

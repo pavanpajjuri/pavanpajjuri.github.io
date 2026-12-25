@@ -91,16 +91,38 @@ class ExperienceCard extends Component {
               </div>
               <div className="experience-duration-container">
                 <h3 className="experience-duration">
-                  {experience.duration} | {experience.location}
+                  {[experience.duration, experience.location]
+                    .filter(Boolean)
+                    .join(" | ")}
                 </h3>
               </div>
             </div>
 
             <div className="experience-content">
+              {experience.stats && (
+                <ul className="experience-stats">
+                  {experience.stats.map((stat) => (
+                    <li key={stat.label}>
+                      <strong style={{ color: theme.imageHighlight }}>
+                        {stat.value}
+                      </strong>
+                      {stat.label}
+                    </li>
+                  ))}
+                </ul>
+              )}
               <ul className="experience-description-list">
                 {experience.description.map((point, index) => (
                   <li key={index} className="experience-description-item">
-                    {point}
+                    {point.split("**").map((text, i) =>
+                      i % 2 ? (
+                        <strong key={i} style={{ color: theme.text }}>
+                          {text}
+                        </strong>
+                      ) : (
+                        text
+                      )
+                    )}
                   </li>
                 ))}
               </ul>

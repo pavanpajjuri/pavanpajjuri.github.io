@@ -27,6 +27,11 @@
   margin-bottom: 10px;
 }
 
+.icon-button svg {
+  display: inline-block;
+  vertical-align: -0.125em;
+}
+
 /* .facebook i {
   background-color: #3b5998;
 }

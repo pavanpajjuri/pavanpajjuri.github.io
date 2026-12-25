@@ -7,9 +7,9 @@ const settings = {
 
 //SEO Related settings
 const seo = {
-  title: "Pavan's Portfolio",
+  title: "Pavan Pajjuri | Machine Learning Engineer",
   description:
-    "A passionate individual who always thrives to work on end to end products which develop sustainable and scalable social and technical systems to create impact.",
+    "Pavan Pajjuri is a senior machine learning engineer at Comcast, previously at PayPal, working on customer value, churn, forecasting and fraud detection models.",
   og: {
     title: "Pavan Pajjuri Portfolio",
     type: "website",
@@ -22,10 +22,15 @@ const greeting = {
   title: "Pavan Pajjuri",
   logo_name: "Pavan Pajjuri",
   // nickname: "layman_brother",
-  subTitle:
-    "Data Scientist | ML Engineer | AI Enthusiast. Specializing in deep learning, computer vision, NLP and generative AI. Experienced in fine-tuning CNNs, GANs, LLMs and deploying AI solutions.",
-  resumeLink:
-    "https://drive.google.com/file/d/1FQm2RoJJrAC5YLWtCAFHdHiyjf5LNAnn/view?usp=drive_link",
+  // Each entry is one line under the name: bold part, then the rest.
+  highlights: [
+    ["Senior ML Engineer", "at Comcast, 1.5 years"],
+    ["M.S. Data Science", "from University at Buffalo"],
+    ["ML Engineer", "at PayPal, 3 years"],
+    ["B.Tech. & M.Tech.", "from IIT Madras"],
+  ],
+  // To update the resume, replace this file in the public folder.
+  resumeLink: `${process.env.PUBLIC_URL}/Pavan_Pajjuri_Resume.pdf`,
   portfolio_repository: "https://github.com/pavanpajjuri",
   githubProfile: "https://github.com/pavanpajjuri",
 };
@@ -67,7 +72,7 @@ const socialMediaLinks = [
   {
     name: "X-Twitter",
     link: "https://x.com/pavanpaj",
-    fontAwesomeIcon: "fa-x-twitter", // Reference https://fontawesome.com/icons/x-twitter?f=brands&s=solid
+    iconName: "simple-icons:x",
     backgroundColor: "#000000", // Reference https://simpleicons.org/?q=x
   },
   // {
@@ -87,93 +92,102 @@ const socialMediaLinks = [
 const skills = {
   data: [
     {
-      title: "Data Science & AI",
+      title: "Machine Learning & AI",
       fileName: "DataScienceImg",
       skills: [
-        "⚡ Specializing in AI/ML, with expertise in deep learning, computer vision, NLP, and generative models.",
-        "⚡ Developing and deploying scalable ML models, including CNNs, GANs, LLMs, Object detection and Recommender systems.",
-        "⚡ Architecting end-to-end AI pipelines, integrating MLOps for automation and cloud-based deployment.",
-        // "⚡ Advancing model interpretability and decision-making with explainable AI techniques and data-driven insights.",
-        "⚡ Working at the intersection of AI and big data, leveraging scalable ML frameworks and real-time inference.",
-        "⚡ Creating insightful visualizations and interactive dashboards using Tableau to drive data-driven decision-making.",
+        {
+          title: "Machine Learning",
+          lines: [
+            "Pricing, revenue and customer value models across 26M+ accounts at Comcast.",
+            "Explainable fraud detection models for 50+ global merchants at PayPal.",
+          ],
+        },
+        {
+          title: "Deep Learning",
+          lines: [
+            "Transformers, GANs and computer vision models built in PyTorch.",
+          ],
+        },
+        {
+          title: "LLM Applications",
+          lines: ["Retrieval, agents and grounded question answering."],
+        },
+        {
+          title: "End-to-End ML Pipelines",
+          lines: [
+            "From raw data and feature engineering to training and deployment on AWS.",
+          ],
+        },
       ],
+      // Each icon has to exist in src/assets/icons.json.
       softwareSkills: [
         {
           skillName: "Python",
-          fontAwesomeClassname: "ion-logo-python",
-          style: {
-            backgroundColor: "transparent",
-            color: "#3776AB",
-          },
+          fontAwesomeClassname: "logos:python",
         },
         {
-          skillName: "R",
-          fontAwesomeClassname: "simple-icons:r",
-          style: {
-            backgroundColor: "transparent",
-            color: "#276DC3", // R's official blue color
-          },
+          skillName: "PyTorch",
+          fontAwesomeClassname: "logos:pytorch-icon",
         },
         {
-          skillName: "Tensorflow",
-          fontAwesomeClassname: "logos-tensorflow",
-          style: {
-            backgroundColor: "transparent",
-          },
+          skillName: "TensorFlow",
+          fontAwesomeClassname: "logos:tensorflow",
         },
         {
           skillName: "Keras",
           fontAwesomeClassname: "simple-icons:keras",
-          style: {
-            backgroundColor: "white",
-            color: "#D00000",
-          },
+          style: { color: "#D00000" },
         },
         {
-          skillName: "PyTorch",
-          fontAwesomeClassname: "logos-pytorch",
-          style: {
-            backgroundColor: "transparent",
-          },
+          skillName: "LangChain",
+          fontAwesomeClassname: "logos:langchain-icon",
         },
         {
-          skillName: "Deeplearning",
-          imageSrc: "deeplearning_ai_logo.png",
+          skillName: "LangGraph",
+          fontAwesomeClassname: "simple-icons:langgraph",
+          style: { color: "#1C3C3C" },
+        },
+        {
+          skillName: "Hugging Face",
+          fontAwesomeClassname: "logos:hugging-face-icon",
+        },
+        {
+          skillName: "OpenAI",
+          fontAwesomeClassname: "logos:openai-icon",
         },
         {
           skillName: "AWS",
-          fontAwesomeClassname: "simple-icons:amazonaws",
-          style: {
-            color: "#FF9900",
-          },
-        },
-        {
-          skillName: "PostgreSQL",
-          fontAwesomeClassname: "simple-icons:postgresql",
-          style: {
-            color: "#336791",
-          },
+          fontAwesomeClassname: "logos:aws",
         },
         {
           skillName: "PySpark",
           fontAwesomeClassname: "simple-icons:apachespark",
-          style: {
-            color: "#E25A1C",
-          },
+          style: { color: "#E25A1C" },
+        },
+        {
+          skillName: "PostgreSQL",
+          fontAwesomeClassname: "logos:postgresql",
+        },
+        {
+          skillName: "Cassandra",
+          fontAwesomeClassname: "logos:cassandra",
+        },
+        {
+          skillName: "R",
+          fontAwesomeClassname: "logos:r-lang",
         },
         {
           skillName: "Tableau",
-          fontAwesomeClassname: "simple-icons:tableau",
-          style: {
-            color: "#336791",
-          },
+          fontAwesomeClassname: "logos:tableau-icon",
         },
         {
-          skillName: "PowerBI",
-          fontAwesomeClassname: "simple-icons:powerbi",
-          style: {
-            color: "#336791",
-          },
+          skillName: "Power BI",
+          fontAwesomeClassname: "logos:microsoft-power-bi",
+        },
+        {
+          skillName: "Gradio",
+          fontAwesomeClassname: "simple-icons:gradio",
+          style: { color: "#F97700" },
         },
       ],
     },
@@ -237,31 +251,28 @@ const skills = {
 const degrees = {
   degrees: [
     {
-      title: "Indian Institute of Technology Madras (IIT Madras)",
-      subtitle: "B.Tech. & M.Tech. in Electrical Engineering",
-      logo_path: "iitm_logo.png",
-      alt_name: "IITM Madras",
-      duration: "2016 - 2021",
-      descriptions: [
-        "⚡ Completed coursework in Data Structures, Algorithms, Machine Learning, and Statistics, gaining hands-on experience and theoretical knowledge.",
-        "⚡ Focused on Deep Learning, Generative AI, and AI-driven automation through advanced coursework and research projects.",
-        "⚡ M.Tech Thesis: 3D Vision-based Navigation using Deep Reinforcement Learning (DRL) for autonomous robotic navigation under Dr. V Srinivasa Chakravarthy.",
-        "⚡ Graduate Teaching Assistant for 'Applied Programming Lab (Python)', guiding students in Python development and data science applications.",
-      ],
-      website_link: "https://www.iitm.ac.in/",
-    },
-    {
-      title: "University at Buffalo SUNY",
+      title: "University at Buffalo, SUNY",
       subtitle: "M.S. in Data Science",
       logo_path: "ub_logo.png",
       alt_name: "University at Buffalo",
       duration: "2024 - 2025",
       descriptions: [
-        "⚡ Specializing in Deep Learning, Computer Vision, and NLP with coursework in Advanced Machine Learning and Cloud Computing.",
-        "⚡ Researching scalable AI models and real-world deployment strategies for large-scale AI applications.",
-        "⚡ Graduate Teaching Assistant for 'Data Management and Query Language' course, mentoring students in SQL and database management.",
+        "Graduated with a 4.0/4.0 GPA, focusing on deep learning, computer vision and NLP.",
+        "Graduate Teaching Assistant for Data Management and Query Language.",
       ],
       website_link: "https://www.buffalo.edu/",
+    },
+    {
+      title: "Indian Institute of Technology Madras (IIT Madras)",
+      subtitle: "B.Tech. & M.Tech. in Electrical Engineering",
+      logo_path: "iitm_logo.png",
+      alt_name: "IIT Madras",
+      duration: "2016 - 2021",
+      descriptions: [
+        "Thesis: 3D vision-based navigation using deep reinforcement learning, advised by Dr. V. Srinivasa Chakravarthy.",
+        "Graduate Teaching Assistant for Applied Programming Lab (Python).",
+      ],
+      website_link: "https://www.iitm.ac.in/",
     },
   ],
 };
@@ -382,15 +393,37 @@ const certifications = {
 // Experience Page
 const experience = {
   title: "Experience",
-  subtitle: "3+ Years of Experience",
+  subtitle: "4.5+ Years of Experience",
   description:
-    "I have worked as a Data Scientist and ML Engineer, specializing in Machine Learning and Deep Learning. I have experience developing and deploying large-scale AI models at PayPal and Samsung R&D.  Additionally, I have been a Graduate Teaching Assistant, mentoring students in data science and programming.",
+    "Machine learning at Comcast, PayPal and Samsung R&D, from pricing decisions to fraud detection.",
   header_image_path: "experience.svg",
+  // Text between ** and ** in the descriptions is shown in bold.
   sections: [
     {
       title: "Work",
       work: true,
       experiences: [
+        {
+          title: "Senior Machine Learning Engineer",
+          company: "Comcast",
+          company_url: "https://corporate.comcast.com",
+          logo_path: "comcast_logo.png",
+          duration: "Jul 2025 - Present",
+          location: "Philadelphia, USA",
+          stats: [
+            { value: "$10M+", label: "projected loss exposed" },
+            { value: "26M+", label: "accounts covered" },
+            { value: "Within 1%", label: "of actual monthly revenue" },
+            { value: "5.3%", label: "less bill forecasting error" },
+          ],
+          description: [
+            "**Drove senior leadership pricing decisions across 26M+ accounts** by **leading a 6-person team** to build a customer value engine that **exposed a projected $10M+ loss** in a deep new-customer discount.",
+            "**Sized a –$3.4B to +$1.4B swing in projected five-year internet revenue** by building the forecasting pipeline across internet, video and mobile that senior leaders use for pricing and competitive planning.",
+            "**Cut bill forecasting error by 5.3%** on 7.1M future customer-months with a LightGBM model that powers revenue and customer value projections.",
+            "**Predicted monthly revenue within 1% and broadband subscribers within 2.5% of actuals** in out-of-time backtests, using customer-level models on 25M+ accounts and econometric models across 41 markets.",
+          ],
+          color: "#0879bf",
+        },
         {
           title: "Machine Learning Engineer",
           company: "PayPal India",
@@ -398,11 +431,17 @@ const experience = {
           logo_path: "paypal_logo.png",
           duration: "Jan 2021 - Jan 2024",
           location: "Hyderabad, India",
+          stats: [
+            { value: "50+", label: "global merchants" },
+            { value: "$2M", label: "in revenue" },
+            { value: "67%", label: "fraud precision, up from 55%" },
+            { value: "40%", label: "less query time" },
+          ],
           description: [
-            "Designed and deployed ML-based fraud detection models, analyzing transaction data for 50+ global merchants by minimizing losses and building $2M in revenue using decision trees and anomaly detection techniques.",
-            "Generated and automated reports on Tableau Dashboards to perform trend analysis and research on real-time payment volumes by capturing fraud beforehand, increasing merchant retention by 70%.",
-            "Enhanced model explainability and feature importance by implementing TabNet with LIME & SHAP on a 250K+ transaction dataset, increasing fraud rejection precision from 55% to 67%.",
-            "Developed an end-to-end pipeline for data extraction, analysis, and feature engineering from Cassandra DB, reducing query time by 40% and accelerating fraud risk assessments.",
+            "Designed and deployed fraud detection models for **50+ global merchants** using decision trees and anomaly detection, cutting losses and building **$2M in revenue**.",
+            "Raised fraud rejection precision **from 55% to 67%** on **250K+ transactions** with TabNet, using LIME and SHAP to explain the model’s decisions.",
+            "Built the pipeline for data extraction, analysis and feature engineering from Cassandra, **reducing query time by 40%**.",
+            "Automated Tableau reporting on real-time payment volumes to catch fraud earlier, increasing **merchant retention by 70%**.",
           ],
           color: "#0879bf",
         },
@@ -418,17 +457,22 @@ const experience = {
           logo_path: "samsung_logo.png",
           duration: "May 2020 - Jul 2020",
           location: "Noida, India",
+          stats: [
+            { value: "30%", label: "better accuracy" },
+            { value: "20%", label: "more engagement" },
+            { value: "100K+", label: "chatbot users" },
+          ],
           description: [
-            "Enhanced recommendation systems by integrating CNN-based visual embeddings with Knowledge Graphs, boosting accuracy by 30% and user engagement by 20%.",
-            "Developed a path-based KPRN algorithm, achieving a Precision@10 score of 0.086 on the MovieLens 1M dataset.",
-            "Integrated the model into Samsung’s chatbot, improving response relevance by 20% for 100K+ users.",
+            "Combined CNN image embeddings with knowledge graphs in a recommendation system, **improving accuracy by 30%** and **user engagement by 20%**.",
+            "Developed a path-based KPRN recommender that reached a **Precision@10 of 0.086** on MovieLens 1M.",
+            "Integrated the model into Samsung’s chatbot, improving **response relevance by 20%** for **100K+ users**.",
           ],
           color: "#4285F4",
         },
       ],
     },
     {
-      title: "Volunteerships",
+      title: "Volunteering",
       experiences: [
         {
           title: "Manager and Strategist",
@@ -437,10 +481,10 @@ const experience = {
           logo_path: "ecell_logo.png",
           duration: "July 2017 - May 2019",
           location: "Chennai, India",
+          stats: [{ value: "30+", label: "startups and investors" }],
           description: [
-            "Led strategic initiatives at IIT Madras' Entrepreneurship Cell, driving startup incubation and innovation.",
-            "Organized workshops, networking events, and mentorship programs, connecting aspiring entrepreneurs with industry leaders.",
-            "Strengthened startup engagement by collaborating with 30+ startups and investors to expand funding and support opportunities.",
+            "Worked with startups and investors to expand funding and support for new founders.",
+            "Organized workshops, networking events and mentorship programs with industry leaders.",
           ],
           color: "#4285F4",
         },
@@ -453,7 +497,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "My projects leverage cutting-edge AI and ML technologies, with a strong focus on developing and deploying data-driven solutions. I specialize in building deep learning models from scratch, optimizing ML workflows, and deploying scalable AI applications on cloud infrastructure.",
+    "Agents, generative models and transformers, built from the ground up and, where it counts, deployed.",
   avatar_image_path: "projects_image.svg",
 };
 
@@ -468,7 +512,7 @@ const publications = {
     {
       id: "optimization-algorithms-deep-learning",
       name: "Optimization Algorithms in Deep Learning from Scratch",
-      createdAt: "2025-18-02T00:00:00Z",
+      createdAt: "2025-02-18T00:00:00Z",
       description: "Blog published on Medium",
       url:
         "https://medium.com/@pavan.pajjuri99/optimization-algorithms-in-deep-learning-from-scratch-e1395898a4b6",
@@ -494,9 +538,9 @@ const publications = {
 const contactPageData = {
   contactSection: {
     title: "Contact Me",
-    profile_image_path: "pavan.png",
+    profile_image_path: "pavan.webp",
     description:
-      "Feel free to reach out anytime—I’d love to connect and have a conversation with you!",
+      "I’d love to hear from you. Email is the best way to reach me.",
   },
   // blogSection: {
   //   title: "Blogs",

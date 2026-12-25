@@ -89,12 +89,38 @@
   margin-top: 10px;
 }
 
+.experience-description-item strong {
+  font-family: "Google Sans Bold";
+  font-weight: normal;
+}
+
 .experience-description-item {
-  font-family: "Google Sans Medium";
+  font-family: "Google Sans Regular";
   font-size: 16px;
   color: #444;
   line-height: 1.5;
   list-style-type: "🔹 "; /* Use a bullet style like Education */
+}
+
+/* Headline numbers */
+.experience-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem 2.5rem;
+  margin: 5px 0 15px;
+  padding: 0 5px;
+  list-style: none;
+  text-align: left;
+  color: #444;
+  font-size: 15px;
+}
+
+.experience-stats strong {
+  display: block;
+  font-family: "Google Sans Bold";
+  font-weight: normal;
+  font-size: 30px;
+  line-height: 1.2;
 }
 
 /* Remove Extra Margins */
@@ -122,6 +148,10 @@
 
   .experience-body {
     width: 100%;
+  }
+
+  .experience-description-list {
+    text-align: left;
   }
 
   .experience-title {

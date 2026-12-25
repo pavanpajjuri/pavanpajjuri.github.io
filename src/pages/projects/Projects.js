@@ -2,6 +2,7 @@ import React, { Component } from "react";
 import Header from "../../components/header/Header";
 import Footer from "../../components/footer/Footer";
 import GithubRepoCard from "../../components/githubRepoCard/GithubRepoCard";
+import FeaturedProject from "../../components/featuredProject/FeaturedProject";
 import PublicationCard from "../../components/publicationsCard/PublicationCard";
 import Button from "../../components/button/Button";
 import TopButton from "../../components/topButton/TopButton";
@@ -13,6 +14,7 @@ import {
   publications,
 } from "../../portfolio.js";
 import ProjectsData from "../../shared/opensource/projects.json";
+import { featured } from "../../shared/featured_projects";
 import "./Projects.css";
 import ProjectsImg from "./ProjectsImg";
 
@@ -48,6 +50,15 @@ class Projects extends Component {
               </div>
             </div>
           </Fade>
+        </div>
+        <div className="featured-list">
+          {featured.map((project) => (
+            <FeaturedProject
+              key={project.title}
+              project={project}
+              theme={theme}
+            />
+          ))}
         </div>
         <div className="repo-cards-div-main">
           {ProjectsData.data.map((repo, index) => {

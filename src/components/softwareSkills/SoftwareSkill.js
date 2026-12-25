@@ -1,5 +1,6 @@
 import React from "react";
 import "./SoftwareSkill.css";
+import Icon from "../icon/Icon";
 import { OverlayTrigger, Tooltip } from "react-bootstrap";
 
 class SoftwareSkill extends React.Component {
@@ -28,12 +29,10 @@ class SoftwareSkill extends React.Component {
                 >
                   <li className="software-skill-inline" name={logo.skillName}>
                     {logo.fontAwesomeClassname && (
-                      <span
-                        className="iconify"
-                        data-icon={logo.fontAwesomeClassname}
+                      <Icon
+                        name={logo.fontAwesomeClassname}
                         style={logo.style}
-                        data-inline="false"
-                      ></span>
+                      />
                     )}
                     {!logo.fontAwesomeClassname && logo.imageSrc && (
                       <img
