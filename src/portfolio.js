@@ -29,8 +29,8 @@ const greeting = {
     ["ML Engineer", "at PayPal, 3 years"],
     ["B.Tech. & M.Tech.", "from IIT Madras"],
   ],
-  resumeLink:
-    "https://drive.google.com/file/d/1FQm2RoJJrAC5YLWtCAFHdHiyjf5LNAnn/view?usp=drive_link",
+  // To update the resume, replace this file in the public folder.
+  resumeLink: `${process.env.PUBLIC_URL}/Pavan_Pajjuri_Resume.pdf`,
   portfolio_repository: "https://github.com/pavanpajjuri",
   githubProfile: "https://github.com/pavanpajjuri",
 };
@@ -409,6 +409,7 @@ const experience = {
           company_url: "https://corporate.comcast.com",
           logo_path: "comcast_logo.png",
           duration: "Jul 2025 - Present",
+          location: "Philadelphia, USA",
           stats: [
             { value: "$10M+", label: "projected loss exposed" },
             { value: "26M+", label: "accounts covered" },

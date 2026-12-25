@@ -9,6 +9,7 @@ My portfolio: https://pavanpajjuri.github.io/
 | Intro, links, skills, education, jobs, articles | `src/portfolio.js` |
 | Large project tiles | `src/shared/featured_projects.js` |
 | Small project cards | `src/shared/opensource/projects.json` |
+| Resume | `public/Pavan_Pajjuri_Resume.pdf` |
 
 ## Running locally
 
