@@ -91,7 +91,9 @@ class ExperienceCard extends Component {
               </div>
               <div className="experience-duration-container">
                 <h3 className="experience-duration">
-                  {experience.duration} | {experience.location}
+                  {[experience.duration, experience.location]
+                    .filter(Boolean)
+                    .join(" | ")}
                 </h3>
               </div>
             </div>

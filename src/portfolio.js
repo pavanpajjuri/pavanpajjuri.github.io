@@ -9,7 +9,7 @@ const settings = {
 const seo = {
   title: "Pavan Pajjuri | Machine Learning Engineer",
   description:
-    "Pavan Pajjuri is a machine learning engineer with experience at PayPal and Samsung R&D, working on fraud detection, LLM applications and generative models.",
+    "Pavan Pajjuri is a senior machine learning engineer at Comcast, previously at PayPal, working on customer value, churn, forecasting and fraud detection models.",
   og: {
     title: "Pavan Pajjuri Portfolio",
     type: "website",
@@ -23,7 +23,7 @@ const greeting = {
   logo_name: "Pavan Pajjuri",
   // nickname: "layman_brother",
   subTitle:
-    "Machine Learning Engineer. Three years at PayPal building fraud detection models, a master’s in data science, and hands-on work with LLM agents, transformers and generative models.",
+    "Senior Machine Learning Engineer at Comcast, with 1.5 years building customer value, churn and forecasting models. Before that, three years at PayPal on fraud detection and a master’s in data science.",
   resumeLink:
     "https://drive.google.com/file/d/1FQm2RoJJrAC5YLWtCAFHdHiyjf5LNAnn/view?usp=drive_link",
   portfolio_repository: "https://github.com/pavanpajjuri",
@@ -383,15 +383,35 @@ const certifications = {
 // Experience Page
 const experience = {
   title: "Experience",
-  subtitle: "3+ Years of Experience",
+  subtitle: "4.5+ Years of Experience",
   description:
-    "Machine learning at PayPal and Samsung R&D, with models that reached real merchants and users.",
+    "Machine learning at Comcast, PayPal and Samsung R&D, from pricing decisions to fraud detection.",
   header_image_path: "experience.svg",
   sections: [
     {
       title: "Work",
       work: true,
       experiences: [
+        {
+          title: "Senior Machine Learning Engineer",
+          company: "Comcast",
+          company_url: "https://corporate.comcast.com",
+          logo_path: "comcast_logo.png",
+          duration: "Jul 2025 - Present",
+          stats: [
+            { value: "26M+", label: "accounts evaluated" },
+            { value: "14%", label: "fewer disconnections, projected" },
+            { value: "5.3%", label: "less bill forecasting error" },
+            { value: "6", label: "people on the team I led" },
+          ],
+          description: [
+            "Led a 6-person team to build a customer value engine senior leaders use to evaluate pricing across 26M+ accounts, flagging a new-customer discount projected to erode $10.8M in lifetime value.",
+            "Developed a Cox survival model that powers churn predictions in the pricing engine, helping identify a retention offer projected to reduce disconnections by 14% while preserving customer value.",
+            "Built an internet, video and mobile forecasting pipeline senior leaders use to compare pricing and market scenarios, with projected five-year broadband revenue impacts from -$3.4B to +$1.4B.",
+            "Reduced out-of-time bill forecasting error by 5.3% across 7.1M customer-months with a LightGBM model, feeding the customer value projections leaders use in pricing and promotion decisions.",
+          ],
+          color: "#0879bf",
+        },
         {
           title: "Machine Learning Engineer",
           company: "PayPal India",
