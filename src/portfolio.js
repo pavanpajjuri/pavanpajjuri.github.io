@@ -22,8 +22,13 @@ const greeting = {
   title: "Pavan Pajjuri",
   logo_name: "Pavan Pajjuri",
   // nickname: "layman_brother",
-  subTitle:
-    "Senior Machine Learning Engineer at Comcast, with 1.5 years building customer value, churn and forecasting models. Before that, three years at PayPal on fraud detection and a master’s in data science.",
+  // Each entry is one line under the name: bold part, then the rest.
+  highlights: [
+    ["Senior ML Engineer", "at Comcast, 1.5 years"],
+    ["M.S. Data Science", "from University at Buffalo"],
+    ["ML Engineer", "at PayPal, 3 years"],
+    ["B.Tech. & M.Tech.", "from IIT Madras"],
+  ],
   resumeLink:
     "https://drive.google.com/file/d/1FQm2RoJJrAC5YLWtCAFHdHiyjf5LNAnn/view?usp=drive_link",
   portfolio_repository: "https://github.com/pavanpajjuri",

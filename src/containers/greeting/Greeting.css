@@ -93,3 +93,36 @@
     justify-content: center;
   }
 }
+
+/* Highlights under the name, one per line */
+.greeting-highlights {
+  margin: 30px 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Google Sans Regular";
+  font-size: 24px;
+  line-height: 1.4;
+}
+
+.greeting-highlights li + li {
+  margin-top: 10px;
+}
+
+.greeting-highlights strong {
+  font-family: "Google Sans Medium";
+  font-weight: normal;
+}
+
+@media (max-width: 1380px) {
+  .greeting-highlights {
+    font-size: 21px;
+  }
+}
+
+@media (max-width: 768px) {
+  .greeting-highlights {
+    margin: 20px 0;
+    font-size: 16px;
+    text-align: center;
+  }
+}
