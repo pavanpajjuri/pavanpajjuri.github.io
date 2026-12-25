@@ -12,14 +12,14 @@
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource-variable/hanken-grotesk": "^6.0.0",
-    "@tailwindcss/vite": "^4.3.5",
+    "@fontsource-variable/google-sans": "^6.0.0",
     "astro": "^7.5.3",
-    "sharp": "^0.35.6",
-    "tailwindcss": "^4.3.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
+    "@iconify-json/logos": "^1.2.21",
+    "@iconify-json/simple-icons": "^1.2.107",
     "typescript": "^5.9.3"
   }
 }

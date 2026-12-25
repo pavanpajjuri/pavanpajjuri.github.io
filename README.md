@@ -1,6 +1,6 @@
 # pavanpajjuri.github.io
 
-My portfolio, built with [Astro](https://astro.build) and [Tailwind CSS](https://tailwindcss.com).
+My portfolio, built with [Astro](https://astro.build).
 
 ## Updating content
 
@@ -20,4 +20,4 @@ npm run dev
 
 Merging to `main` builds and publishes the site through GitHub Actions.
 
-Versions before this rebuild were based on [masterPortfolio](https://github.com/ashutosh1919/masterPortfolio) by Ashutosh Hathidara (MIT License).
+The illustrations, and all versions before this rebuild, come from [masterPortfolio](https://github.com/ashutosh1919/masterPortfolio) by Ashutosh Hathidara (MIT License).

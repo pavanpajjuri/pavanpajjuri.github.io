@@ -8,7 +8,7 @@ export interface FeaturedProject {
   title: string;
   summary: string;
   details: string[];
-  tech: string[];
+  tech: { name: string; icon: string }[];
   links: Link[];
 }
 
@@ -24,7 +24,12 @@ export const featured: FeaturedProject[] = [
       "A LangGraph agent decides when to search the documents and when to reply directly, and remembers the conversation.",
       "Resumes are split by section before chunking, so education, experience and projects stay separate in search.",
     ],
-    tech: ["LangGraph", "LangChain", "OpenAI", "Chroma", "Gradio"],
+    tech: [
+      { name: "LangGraph", icon: "simple-icons:langgraph" },
+      { name: "LangChain", icon: "logos:langchain-icon" },
+      { name: "OpenAI", icon: "logos:openai-icon" },
+      { name: "Gradio", icon: "simple-icons:gradio" },
+    ],
     links: [
       { label: "Live demo", url: "https://huggingface.co/spaces/pavanpaj/resume_qa_bot_v2" },
       { label: "Code", url: `${gh}/RAG_Resume_Chatbot` },
@@ -39,7 +44,11 @@ export const featured: FeaturedProject[] = [
       "Trained in PyTorch for 200 epochs on the CUB-200-2011 birds dataset, reaching an Inception Score of 4.2 and an FID of 121.",
       "Packaged the model for S3 and SageMaker inference, and documented the permission, memory and timeout problems I solved on the way.",
     ],
-    tech: ["PyTorch", "CLIP", "AWS SageMaker", "S3"],
+    tech: [
+      { name: "PyTorch", icon: "logos:pytorch-icon" },
+      { name: "AWS SageMaker", icon: "logos:aws" },
+      { name: "S3", icon: "logos:aws-s3" },
+    ],
     links: [
       { label: "Model code", url: `${gh}/Text-to-Image-GAN-from-scratch` },
       { label: "Deployment", url: `${gh}/End-to-End-AWS-SageMaker-Deployment-for-Text-to-Image-GAN` },
@@ -54,7 +63,10 @@ export const featured: FeaturedProject[] = [
       "Implements multi-head attention, the encoder and decoder, masking and the training loop, trained on Multi30k.",
       "Uses layer normalization before each block and learned positional embeddings in place of the paper’s originals.",
     ],
-    tech: ["PyTorch", "spaCy", "Multi30k"],
+    tech: [
+      { name: "Python", icon: "logos:python" },
+      { name: "PyTorch", icon: "logos:pytorch-icon" },
+    ],
     links: [{ label: "Code", url: `${gh}/Transformers-from-scratch` }],
   },
 ];
@@ -67,7 +79,7 @@ export const more: { title: string; summary: string; url: string }[] = [
   },
   {
     title: "GAN from scratch",
-    summary: "An image generator trained on CIFAR-10 in PyTorch.",
+    summary: "An image generator trained on CIFAR‑10 in PyTorch.",
     url: `${gh}/GAN-from-scratch`,
   },
   {

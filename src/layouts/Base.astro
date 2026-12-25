@@ -47,6 +47,9 @@ const person = {
         try { saved = localStorage.getItem("theme"); } catch {}
         const dark = saved ? saved === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
         document.documentElement.dataset.theme = dark ? "dark" : "light";
+        // Without this class everything is visible and still.
+        if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches)
+          document.documentElement.classList.add("motion");
       })();
     </script>
   </head>

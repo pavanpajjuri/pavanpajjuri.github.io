@@ -1,41 +1,21 @@
 ---
 import { profile } from "../data/profile";
-const nav = [
-  ["Experience", "#experience"],
-  ["Projects", "#projects"],
-  ["Skills", "#skills"],
-  ["Education", "#education"],
-  ["Contact", "#contact"],
-];
+const nav = ["Skills", "Experience", "Projects", "Education", "Contact"];
 ---
 
-<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-20 focus:bg-page focus:px-4 focus:py-2">Skip to content</a>
-<header class="z-10 border-b border-rule bg-page sm:sticky sm:top-0">
-  <div class="mx-auto flex max-w-5xl flex-wrap items-center gap-x-7 px-5 sm:h-16 sm:px-8">
-    <a href="#top" class="mr-auto py-3 font-semibold">{profile.name}</a>
-    <nav aria-label="Sections" class="order-last w-full sm:order-none sm:w-auto">
-      <ul class="-mx-1 flex justify-between text-[0.8125rem] text-muted min-[22.5rem]:text-[0.9375rem] sm:mx-0 sm:gap-6">
-        {nav.map(([label, href]) => (
-          <li><a href={href} class="block px-1 py-3 transition-colors hover:text-ink sm:px-0">{label}</a></li>
-        ))}
-      </ul>
+<a href="#main" class="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a href="#top" class="sign" aria-label={`${profile.name}, back to top`}>&lt;<span>{profile.name}</span>/&gt;</a>
+    <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav" aria-label="Sections">
+      <ul>{nav.map((n) => <li><a href={`#${n.toLowerCase()}`}>{n}</a></li>)}</ul>
     </nav>
-    <button id="theme" type="button" aria-label="Switch between light and dark mode" class="-mr-2.5 grid size-11 cursor-pointer place-items-center rounded text-muted transition-colors hover:text-ink">
-      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path class="dark:hidden" d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500Z" />
-        <g class="hidden dark:block"><circle cx="12" cy="12" r="4" /><path d="M12 2.500v2M12 19.500v2M4.500 12h-2M21.500 12h-2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400" /></g>
+    <button id="theme" type="button" aria-label="Switch between light and dark mode">
+      <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path class="moon" d="M20 14.500A8.500 8.500 0 0 1 9.500 4a8.500 8.500 0 1 0 10.500 10.500Z" />
+        <g class="sun"><circle cx="12" cy="12" r="4" /><path d="M12 2.500v2M12 19.500v2M4.500 12h-2M21.500 12h-2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400" /></g>
       </svg>
     </button>
   </div>
 </header>
-
-<script>
-  document.getElementById("theme")?.addEventListener("click", () => {
-    const root = document.documentElement;
-    const next = root.dataset.theme === "dark" ? "light" : "dark";
-    root.dataset.theme = next;
-    try {
-      localStorage.setItem("theme", next);
-    } catch {}
-  });
-</script>
