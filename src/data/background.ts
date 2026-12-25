@@ -19,7 +19,7 @@ export const education: {
     degree: "M.S. in Data Science",
     dates: "2024 – 2025",
     points: [
-      "Focus on deep learning, computer vision and NLP.",
+      "Graduated with a 4.0/4.0 GPA, focusing on deep learning, computer vision and NLP.",
       "Graduate Teaching Assistant for Data Management and Query Language.",
     ],
   },
