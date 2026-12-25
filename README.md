@@ -1,23 +1,22 @@
 # pavanpajjuri.github.io
 
-My portfolio, built with [Astro](https://astro.build).
+My portfolio: https://pavanpajjuri.github.io/
 
 ## Updating content
 
 | To change | Edit |
 | --- | --- |
-| Intro, links, resume | `src/data/profile.ts` |
-| Jobs | `src/data/experience.ts` |
-| Projects | `src/data/projects.ts` |
-| Skills, education, writing | `src/data/background.ts` |
+| Intro, links, skills, education, jobs, articles | `src/portfolio.js` |
+| Large project tiles | `src/shared/featured_projects.js` |
+| Small project cards | `src/shared/opensource/projects.json` |
 
 ## Running locally
 
 ```sh
 npm install
-npm run dev
+npm start
 ```
 
 Merging to `main` builds and publishes the site through GitHub Actions.
 
-The illustrations, and all versions before this rebuild, come from [masterPortfolio](https://github.com/ashutosh1919/masterPortfolio) by Ashutosh Hathidara (MIT License).
+Based on [masterPortfolio](https://github.com/ashutosh1919/masterPortfolio) by Ashutosh Hathidara (MIT License).
