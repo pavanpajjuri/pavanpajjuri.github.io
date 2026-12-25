@@ -89,8 +89,13 @@
   margin-top: 10px;
 }
 
+.experience-description-item strong {
+  font-family: "Google Sans Bold";
+  font-weight: normal;
+}
+
 .experience-description-item {
-  font-family: "Google Sans Medium";
+  font-family: "Google Sans Regular";
   font-size: 16px;
   color: #444;
   line-height: 1.5;

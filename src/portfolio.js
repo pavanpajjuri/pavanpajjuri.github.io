@@ -387,6 +387,7 @@ const experience = {
   description:
     "Machine learning at Comcast, PayPal and Samsung R&D, from pricing decisions to fraud detection.",
   header_image_path: "experience.svg",
+  // Text between ** and ** in the descriptions is shown in bold.
   sections: [
     {
       title: "Work",
@@ -399,16 +400,16 @@ const experience = {
           logo_path: "comcast_logo.png",
           duration: "Jul 2025 - Present",
           stats: [
+            { value: "$10.8M", label: "projected value loss flagged" },
             { value: "26M+", label: "accounts evaluated" },
             { value: "14%", label: "fewer disconnections, projected" },
             { value: "5.3%", label: "less bill forecasting error" },
-            { value: "6", label: "people on the team I led" },
           ],
           description: [
-            "Led a 6-person team to build a customer value engine senior leaders use to evaluate pricing across 26M+ accounts, flagging a new-customer discount projected to erode $10.8M in lifetime value.",
-            "Developed a Cox survival model that powers churn predictions in the pricing engine, helping identify a retention offer projected to reduce disconnections by 14% while preserving customer value.",
-            "Built an internet, video and mobile forecasting pipeline senior leaders use to compare pricing and market scenarios, with projected five-year broadband revenue impacts from -$3.4B to +$1.4B.",
-            "Reduced out-of-time bill forecasting error by 5.3% across 7.1M customer-months with a LightGBM model, feeding the customer value projections leaders use in pricing and promotion decisions.",
+            "**Led a 6-person team** to build a customer value engine senior leaders use to evaluate pricing across **26M+ accounts**, flagging a new-customer discount **projected to erode $10.8M in lifetime value**.",
+            "Developed a **Cox survival model** that powers churn predictions in the pricing engine, helping identify a retention offer projected to **reduce disconnections by 14%** while preserving customer value.",
+            "Built an internet, video and mobile forecasting pipeline senior leaders use to compare pricing and market scenarios, with projected **five-year broadband revenue impacts from -$3.4B to +$1.4B**.",
+            "Reduced out-of-time **bill forecasting error by 5.3%** across **7.1M customer-months** with a LightGBM model, feeding the customer value projections leaders use in pricing and promotion decisions.",
           ],
           color: "#0879bf",
         },
@@ -426,10 +427,10 @@ const experience = {
             { value: "40%", label: "less query time" },
           ],
           description: [
-            "Designed and deployed fraud detection models for 50+ global merchants using decision trees and anomaly detection, cutting losses and building $2M in revenue.",
-            "Raised fraud rejection precision from 55% to 67% on 250K+ transactions with TabNet, using LIME and SHAP to explain the model’s decisions.",
-            "Built the pipeline for data extraction, analysis and feature engineering from Cassandra, reducing query time by 40%.",
-            "Automated Tableau reporting on real-time payment volumes to catch fraud earlier, increasing merchant retention by 70%.",
+            "Designed and deployed fraud detection models for **50+ global merchants** using decision trees and anomaly detection, cutting losses and building **$2M in revenue**.",
+            "Raised fraud rejection precision **from 55% to 67%** on **250K+ transactions** with TabNet, using LIME and SHAP to explain the model’s decisions.",
+            "Built the pipeline for data extraction, analysis and feature engineering from Cassandra, **reducing query time by 40%**.",
+            "Automated Tableau reporting on real-time payment volumes to catch fraud earlier, increasing **merchant retention by 70%**.",
           ],
           color: "#0879bf",
         },
@@ -451,9 +452,9 @@ const experience = {
             { value: "100K+", label: "chatbot users" },
           ],
           description: [
-            "Combined CNN image embeddings with knowledge graphs in a recommendation system, improving accuracy by 30% and user engagement by 20%.",
-            "Developed a path-based KPRN recommender that reached a Precision@10 of 0.086 on MovieLens 1M.",
-            "Integrated the model into Samsung’s chatbot, improving response relevance by 20% for 100K+ users.",
+            "Combined CNN image embeddings with knowledge graphs in a recommendation system, **improving accuracy by 30%** and **user engagement by 20%**.",
+            "Developed a path-based KPRN recommender that reached a **Precision@10 of 0.086** on MovieLens 1M.",
+            "Integrated the model into Samsung’s chatbot, improving **response relevance by 20%** for **100K+ users**.",
           ],
           color: "#4285F4",
         },

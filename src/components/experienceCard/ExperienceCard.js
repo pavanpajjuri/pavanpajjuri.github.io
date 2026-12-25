@@ -114,7 +114,15 @@ class ExperienceCard extends Component {
               <ul className="experience-description-list">
                 {experience.description.map((point, index) => (
                   <li key={index} className="experience-description-item">
-                    {point}
+                    {point.split("**").map((text, i) =>
+                      i % 2 ? (
+                        <strong key={i} style={{ color: theme.text }}>
+                          {text}
+                        </strong>
+                      ) : (
+                        text
+                      )
+                    )}
                   </li>
                 ))}
               </ul>
