@@ -92,26 +92,31 @@ const socialMediaLinks = [
 const skills = {
   data: [
     {
-      title: "Data Science & AI",
+      title: "Machine Learning & AI",
       fileName: "DataScienceImg",
       skills: [
         {
-          title: "Machine learning",
-          text:
-            "From fraud detection to recommendation systems and computer vision.",
+          title: "Machine Learning",
+          lines: [
+            "Pricing, revenue and customer value models across 26M+ accounts at Comcast.",
+            "Explainable fraud detection models for 50+ global merchants at PayPal.",
+          ],
         },
         {
-          title: "LLM applications",
-          text: "Retrieval, agents and grounded question answering.",
+          title: "Deep Learning",
+          lines: [
+            "Transformers, GANs and computer vision models built in PyTorch.",
+          ],
         },
         {
-          title: "End-to-end pipelines",
-          text: "From data extraction to deployment on AWS.",
+          title: "LLM Applications",
+          lines: ["Retrieval, agents and grounded question answering."],
         },
         {
-          title: "Decision support",
-          text:
-            "Dashboards and explainable models that help teams make decisions.",
+          title: "End-to-End ML Pipelines",
+          lines: [
+            "From raw data and feature engineering to training and deployment on AWS.",
+          ],
         },
       ],
       // Each icon has to exist in src/assets/icons.json.

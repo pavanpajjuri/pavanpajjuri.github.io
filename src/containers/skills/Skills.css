@@ -35,7 +35,7 @@
 
 .skills-list p {
   margin: 0;
-  font-size: 18px;
+  font-size: 16px;
   line-height: 1.4;
 }
 
@@ -62,6 +62,10 @@
   line-height: normal;
 }
 
+.skills-list p + p {
+  margin-top: 6px;
+}
+
 /* Media Query */
 @media (max-width: 1380px) {
   .skills-heading {
@@ -76,7 +80,7 @@
 }
 @media (max-width: 768px) {
   .skills-heading {
-    font-size: 30px;
+    font-size: 26px;
     text-align: center;
   }
   .skills-header {
@@ -92,9 +96,6 @@
   .skills-text-div {
     margin-left: 0px;
     margin: 20px;
-  }
-  .skills-list p {
-    font-size: 16px;
   }
   .skills-text-subtitle {
     font-size: 16px;

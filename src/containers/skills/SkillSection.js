@@ -47,13 +47,17 @@ class SkillSection extends Component {
                 </Fade>
                 <Fade right duration={2000}>
                   <ul className="skills-list">
-                    {skill.skills.map(({ title, text }) => (
+                    {skill.skills.map(({ title, lines }) => (
                       <li
                         key={title}
                         style={{ borderColor: theme.imageHighlight }}
                       >
                         <h2 style={{ color: theme.text }}>{title}</h2>
-                        <p style={{ color: theme.secondaryText }}>{text}</p>
+                        {lines.map((line) => (
+                          <p key={line} style={{ color: theme.secondaryText }}>
+                            {line}
+                          </p>
+                        ))}
                       </li>
                     ))}
                   </ul>
